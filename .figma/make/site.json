@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Explore TKM Plumbing’s residential and commercial services in Pretoria, browse illustrative project imagery, and request a quote or contact the team directly.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
